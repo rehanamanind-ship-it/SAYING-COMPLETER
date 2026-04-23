@@ -1,0 +1,996 @@
+{
+  "sayings": [
+    {
+      "text": "A bird in the hand is worth two in the bush.",
+      "meaning": "It's better to have something certain than risk losing it for something uncertain."
+    },
+    {
+      "text": "Actions speak louder than words.",
+      "meaning": "What you do is more important than what you say."
+    },
+    {
+      "text": "All good things come to those who wait.",
+      "meaning": "Patience will be rewarded."
+    },
+    {
+      "text": "An apple a day keeps the doctor away.",
+      "meaning": "Eating healthy can prevent illness."
+    },
+    {
+      "text": "Better late than never.",
+      "meaning": "It's better to do something late than not at all."
+    },
+    {
+      "text": "Don't count your chickens before they hatch.",
+      "meaning": "Don't assume success before it's certain."
+    },
+    {
+      "text": "Don't put all your eggs in one basket.",
+      "meaning": "Don't risk everything on one venture."
+    },
+    {
+      "text": "Early to bed and early to rise makes a man healthy, wealthy and wise.",
+      "meaning": "Going to bed and waking up early leads to success."
+    },
+    {
+      "text": "Every cloud has a silver lining.",
+      "meaning": "There is something positive in every negative situation."
+    },
+    {
+      "text": "Honesty is the best policy.",
+      "meaning": "Being truthful is always the right choice."
+    },
+    {
+      "text": "Mary had a little lamb, its fleece was white as snow.",
+      "meaning": "A popular nursery rhyme about a girl and her pet lamb."
+    },
+    {
+      "text": "Twinkle twinkle little star, how I wonder what you are.",
+      "meaning": "A children's poem about stars."
+    },
+    {
+      "text": "Humpty Dumpty sat on a wall, Humpty Dumpty had a great fall.",
+      "meaning": "A rhyme about an egg that falls and breaks."
+    },
+    {
+      "text": "Jack and Jill went up the hill to fetch a pail of water.",
+      "meaning": "A nursery rhyme about two children fetching water."
+    },
+    {
+      "text": "Little Miss Muffet sat on a tuffet, eating her curds and whey.",
+      "meaning": "A rhyme about a girl who gets scared by a spider."
+    },
+    {
+      "text": "Old Mother Hubbard went to the cupboard to get her poor dog a bone.",
+      "meaning": "A rhyme about a woman looking for food for her dog."
+    },
+    {
+      "text": "Ring around the rosy, a pocket full of posies.",
+      "meaning": "A children's game song, possibly about the plague."
+    },
+    {
+      "text": "Row row row your boat gently down the stream.",
+      "meaning": "A children's song about rowing a boat."
+    },
+    {
+      "text": "The itsy bitsy spider went up the water spout.",
+      "meaning": "A song about a spider climbing a spout."
+    },
+    {
+      "text": "To be or not to be, that is the question.",
+      "meaning": "A famous line from Shakespeare's Hamlet about existence."
+    },
+    {
+      "text": "All the world's a stage, and all the men and women merely players.",
+      "meaning": "Life is like a play, from Shakespeare's As You Like It."
+    },
+    {
+      "text": "I think therefore I am.",
+      "meaning": "A philosophical statement by Ren\u00c3\u00a9 Descartes."
+    },
+    {
+      "text": "Knowledge is power.",
+      "meaning": "Having knowledge gives you control, by Francis Bacon."
+    },
+    {
+      "text": "The only thing we have to fear is fear itself.",
+      "meaning": "A quote by Franklin D. Roosevelt about overcoming fear."
+    },
+    {
+      "text": "Ask not what your country can do for you, ask what you can do for your country.",
+      "meaning": "A quote by John F. Kennedy encouraging service."
+    },
+    {
+      "text": "A journey of a thousand miles begins with a single step.",
+      "meaning": "Big tasks start small, Chinese proverb."
+    },
+    {
+      "text": "When in Rome, do as the Romans do.",
+      "meaning": "Adapt to local customs."
+    },
+    {
+      "text": "The grass is always greener on the other side.",
+      "meaning": "People think others have it better."
+    },
+    {
+      "text": "You can't judge a book by its cover.",
+      "meaning": "Don't judge based on appearances."
+    },
+    {
+      "text": "Beggars can't be choosers.",
+      "meaning": "If you're in need, you can't be picky."
+    },
+    {
+      "text": "Blood is thicker than water.",
+      "meaning": "Family bonds are stronger than others."
+    },
+    {
+      "text": "Don't bite the hand that feeds you.",
+      "meaning": "Don't harm those who help you."
+    },
+    {
+      "text": "Easy come, easy go.",
+      "meaning": "Things gained easily are lost easily."
+    },
+    {
+      "text": "Fortune favors the bold.",
+      "meaning": "Brave people succeed."
+    },
+    {
+      "text": "Haste makes waste.",
+      "meaning": "Rushing leads to mistakes."
+    },
+    {
+      "text": "If at first you don't succeed, try try again.",
+      "meaning": "Persistence leads to success."
+    },
+    {
+      "text": "Ignorance is bliss.",
+      "meaning": "Not knowing can be happier."
+    },
+    {
+      "text": "Let sleeping dogs lie.",
+      "meaning": "Don't disturb situations that are calm."
+    },
+    {
+      "text": "Look before you leap.",
+      "meaning": "Think before acting."
+    },
+    {
+      "text": "Money can't buy happiness.",
+      "meaning": "Wealth doesn't guarantee joy."
+    },
+    {
+      "text": "Necessity is the mother of invention.",
+      "meaning": "Needs drive creativity."
+    },
+    {
+      "text": "No news is good news.",
+      "meaning": "Lack of information means things are fine."
+    },
+    {
+      "text": "Out of sight, out of mind.",
+      "meaning": "People forget what they don't see."
+    },
+    {
+      "text": "Practice makes perfect.",
+      "meaning": "Repetition improves skills."
+    },
+    {
+      "text": "Rome wasn't built in a day.",
+      "meaning": "Great things take time."
+    },
+    {
+      "text": "The early bird catches the worm.",
+      "meaning": "Being early gives advantage."
+    },
+    {
+      "text": "The pen is mightier than the sword.",
+      "meaning": "Words are more powerful than violence."
+    },
+    {
+      "text": "There's no place like home.",
+      "meaning": "Home is the best place."
+    },
+    {
+      "text": "Time heals all wounds.",
+      "meaning": "Time fixes problems."
+    },
+    {
+      "text": "Two wrongs don't make a right.",
+      "meaning": "Doing bad doesn't justify more bad."
+    },
+    {
+      "text": "When the going gets tough, the tough get going.",
+      "meaning": "Strong people persevere."
+    },
+    {
+      "text": "Where there's a will, there's a way.",
+      "meaning": "Determination finds solutions."
+    },
+    {
+      "text": "You reap what you sow.",
+      "meaning": "You get what you deserve."
+    },
+    {
+      "text": "A friend in need is a friend indeed.",
+      "meaning": "True friends help in tough times."
+    },
+    {
+      "text": "All that glitters is not gold.",
+      "meaning": "Not everything shiny is valuable."
+    },
+    {
+      "text": "Beauty is in the eye of the beholder.",
+      "meaning": "Beauty is subjective."
+    },
+    {
+      "text": "Charity begins at home.",
+      "meaning": "Help your family first."
+    },
+    {
+      "text": "Curiosity killed the cat.",
+      "meaning": "Being too curious can be dangerous."
+    },
+    {
+      "text": "Don't cry over spilled milk.",
+      "meaning": "Don't worry about past mistakes."
+    },
+    {
+      "text": "Every man has his price.",
+      "meaning": "Everyone can be bribed."
+    },
+    {
+      "text": "Familiarity breeds contempt.",
+      "meaning": "Knowing too well leads to disrespect."
+    },
+    {
+      "text": "Give credit where credit is due.",
+      "meaning": "Acknowledge good work."
+    },
+    {
+      "text": "Half a loaf is better than none.",
+      "meaning": "Something is better than nothing."
+    },
+    {
+      "text": "He who laughs last laughs best.",
+      "meaning": "The winner has the last laugh."
+    },
+    {
+      "text": "Home is where the heart is.",
+      "meaning": "Home is where you feel loved."
+    },
+    {
+      "text": "If you can't stand the heat, get out of the kitchen.",
+      "meaning": "If you can't handle pressure, leave."
+    },
+    {
+      "text": "It's no use crying over spilt milk.",
+      "meaning": "Don't regret past actions."
+    },
+    {
+      "text": "Laughter is the best medicine.",
+      "meaning": "Laughing helps health."
+    },
+    {
+      "text": "Live and learn.",
+      "meaning": "Learn from experiences."
+    },
+    {
+      "text": "Many hands make light work.",
+      "meaning": "Teamwork makes tasks easier."
+    },
+    {
+      "text": "Might makes right.",
+      "meaning": "Power justifies actions."
+    },
+    {
+      "text": "Never put off until tomorrow what you can do today.",
+      "meaning": "Do things promptly."
+    },
+    {
+      "text": "One man's trash is another man's treasure.",
+      "meaning": "Value is subjective."
+    },
+    {
+      "text": "People who live in glass houses shouldn't throw stones.",
+      "meaning": "Don't criticize if you're vulnerable."
+    },
+    {
+      "text": "Prevention is better than cure.",
+      "meaning": "Avoid problems beforehand."
+    },
+    {
+      "text": "Seeing is believing.",
+      "meaning": "Believe only what you see."
+    },
+    {
+      "text": "Silence is golden.",
+      "meaning": "Being quiet is valuable."
+    },
+    {
+      "text": "Slow and steady wins the race.",
+      "meaning": "Patience leads to success."
+    },
+    {
+      "text": "Strike while the iron is hot.",
+      "meaning": "Act at the right time."
+    },
+    {
+      "text": "The best defense is a good offense.",
+      "meaning": "Attack to defend."
+    },
+    {
+      "text": "The devil is in the details.",
+      "meaning": "Small things matter."
+    },
+    {
+      "text": "The proof of the pudding is in the eating.",
+      "meaning": "Test to verify."
+    },
+    {
+      "text": "Too many cooks spoil the broth.",
+      "meaning": "Too many people ruin things."
+    },
+    {
+      "text": "Variety is the spice of life.",
+      "meaning": "Diversity makes life interesting."
+    },
+    {
+      "text": "Waste not, want not.",
+      "meaning": "Don't waste, avoid need."
+    },
+    {
+      "text": "What goes around comes around.",
+      "meaning": "Actions have consequences."
+    },
+    {
+      "text": "You can't have your cake and eat it too.",
+      "meaning": "Can't have both."
+    },
+    {
+      "text": "A chain is only as strong as its weakest link.",
+      "meaning": "The whole is limited by the weakest part."
+    },
+    {
+      "text": "A leopard can't change its spots.",
+      "meaning": "People don't change."
+    },
+    {
+      "text": "A picture is worth a thousand words.",
+      "meaning": "Images convey more than words."
+    },
+    {
+      "text": "Absence makes the heart grow fonder.",
+      "meaning": "Distance increases affection."
+    },
+    {
+      "text": "All work and no play makes Jack a dull boy.",
+      "meaning": "Balance work and fun."
+    },
+    {
+      "text": "An ounce of prevention is worth a pound of cure.",
+      "meaning": "Prevent better than fix."
+    },
+    {
+      "text": "Bad news travels fast.",
+      "meaning": "Negative info spreads quickly."
+    },
+    {
+      "text": "Barking dogs seldom bite.",
+      "meaning": "Threats are often empty."
+    },
+    {
+      "text": "Better safe than sorry.",
+      "meaning": "Caution is better."
+    },
+    {
+      "text": "Birds of a feather flock together.",
+      "meaning": "Similar people group."
+    },
+    {
+      "text": "Cleanliness is next to godliness.",
+      "meaning": "Being clean is virtuous."
+    },
+    {
+      "text": "Cut your coat according to your cloth.",
+      "meaning": "Live within means."
+    },
+    {
+      "text": "Discretion is the better part of valor.",
+      "meaning": "Caution is wise."
+    },
+    {
+      "text": "Do unto others as you would have them do unto you.",
+      "meaning": "Treat others as you want."
+    },
+    {
+      "text": "Don't burn your bridges.",
+      "meaning": "Don't ruin relationships."
+    },
+    {
+      "text": "Don't change horses in midstream.",
+      "meaning": "Don't switch plans midway."
+    },
+    {
+      "text": "Don't kill the goose that lays the golden eggs.",
+      "meaning": "Don't destroy a good source."
+    },
+    {
+      "text": "Don't let the cat out of the bag.",
+      "meaning": "Don't reveal secrets."
+    },
+    {
+      "text": "Don't make a mountain out of a molehill.",
+      "meaning": "Don't exaggerate."
+    },
+    {
+      "text": "Don't rock the boat.",
+      "meaning": "Don't cause trouble."
+    },
+    {
+      "text": "Enough is enough.",
+      "meaning": "Stop when sufficient."
+    },
+    {
+      "text": "First come, first served.",
+      "meaning": "Order by arrival."
+    },
+    {
+      "text": "Fools rush in where angels fear to tread.",
+      "meaning": "Stupid people act recklessly."
+    },
+    {
+      "text": "Forewarned is forearmed.",
+      "meaning": "Knowledge prepares you."
+    },
+    {
+      "text": "Good things come in small packages.",
+      "meaning": "Small things can be valuable."
+    },
+    {
+      "text": "Great minds think alike.",
+      "meaning": "Smart people agree."
+    },
+    {
+      "text": "He who hesitates is lost.",
+      "meaning": "Delay causes failure."
+    },
+    {
+      "text": "History repeats itself.",
+      "meaning": "Patterns recur."
+    },
+    {
+      "text": "Honour among thieves.",
+      "meaning": "Even criminals have codes."
+    },
+    {
+      "text": "If the mountain won't come to Muhammad, Muhammad must go to the mountain.",
+      "meaning": "Adapt to circumstances."
+    },
+    {
+      "text": "If wishes were horses, beggars would ride.",
+      "meaning": "Wishes don't come true easily."
+    },
+    {
+      "text": "It takes two to tango.",
+      "meaning": "Both parties are responsible."
+    },
+    {
+      "text": "Jack of all trades, master of none.",
+      "meaning": "Generalist not specialist."
+    },
+    {
+      "text": "Keep your friends close and your enemies closer.",
+      "meaning": "Monitor enemies."
+    },
+    {
+      "text": "Kill two birds with one stone.",
+      "meaning": "Achieve two goals at once."
+    },
+    {
+      "text": "Least said, soonest mended.",
+      "meaning": "Silence fixes issues."
+    },
+    {
+      "text": "Like father, like son.",
+      "meaning": "Children resemble parents."
+    },
+    {
+      "text": "Make hay while the sun shines.",
+      "meaning": "Act when opportunity arises."
+    },
+    {
+      "text": "Misery loves company.",
+      "meaning": "Unhappy people want others unhappy."
+    },
+    {
+      "text": "No man is an island.",
+      "meaning": "People need others."
+    },
+    {
+      "text": "Nothing ventured, nothing gained.",
+      "meaning": "Risk for reward."
+    },
+    {
+      "text": "One swallow doesn't make a summer.",
+      "meaning": "One event doesn't prove."
+    },
+    {
+      "text": "Opposites attract.",
+      "meaning": "Differences draw people."
+    },
+    {
+      "text": "Pride goes before a fall.",
+      "meaning": "Arrogance leads to failure."
+    },
+    {
+      "text": "Put your best foot forward.",
+      "meaning": "Do your best."
+    },
+    {
+      "text": "The bigger they are, the harder they fall.",
+      "meaning": "Large things fail spectacularly."
+    },
+    {
+      "text": "The road to hell is paved with good intentions.",
+      "meaning": "Good plans can go wrong."
+    },
+    {
+      "text": "The squeaky wheel gets the grease.",
+      "meaning": "Complaining gets attention."
+    },
+    {
+      "text": "There are plenty more fish in the sea.",
+      "meaning": "Many options available."
+    },
+    {
+      "text": "There's no smoke without fire.",
+      "meaning": "Rumors have truth."
+    },
+    {
+      "text": "Time and tide wait for no man.",
+      "meaning": "Time doesn't stop."
+    },
+    {
+      "text": "To err is human.",
+      "meaning": "Mistakes are normal."
+    },
+    {
+      "text": "Too much of a good thing.",
+      "meaning": "Excess is bad."
+    },
+    {
+      "text": "Turn the other cheek.",
+      "meaning": "Forgive."
+    },
+    {
+      "text": "United we stand, divided we fall.",
+      "meaning": "Unity is strength."
+    },
+    {
+      "text": "What's done is done.",
+      "meaning": "Can't change past."
+    },
+    {
+      "text": "When all you have is a hammer, everything looks like a nail.",
+      "meaning": "Tools limit perspective."
+    },
+    {
+      "text": "You can't teach an old dog new tricks.",
+      "meaning": "Old people don't change."
+    },
+    {
+      "text": "A rolling stone gathers no moss.",
+      "meaning": "Movement prevents stagnation."
+    },
+    {
+      "text": "A stitch in time saves nine.",
+      "meaning": "Fix early to prevent bigger problems."
+    },
+    {
+      "text": "All roads lead to Rome.",
+      "meaning": "Many paths to same goal."
+    },
+    {
+      "text": "As you sow, so shall you reap.",
+      "meaning": "Actions have consequences."
+    },
+    {
+      "text": "Better to be alone than in bad company.",
+      "meaning": "Prefer solitude over bad friends."
+    },
+    {
+      "text": "Children should be seen and not heard.",
+      "meaning": "Kids should be quiet."
+    },
+    {
+      "text": "Clothes make the man.",
+      "meaning": "Appearance affects perception."
+    },
+    {
+      "text": "Don't judge a man until you've walked a mile in his shoes.",
+      "meaning": "Understand before judging."
+    },
+    {
+      "text": "Every dog has its day.",
+      "meaning": "Everyone gets a chance."
+    },
+    {
+      "text": "Experience is the best teacher.",
+      "meaning": "Learning from doing."
+    },
+    {
+      "text": "Failing to plan is planning to fail.",
+      "meaning": "Planning is essential."
+    },
+    {
+      "text": "Find a penny, pick it up, all day long you'll have good luck.",
+      "meaning": "Superstition about finding money."
+    },
+    {
+      "text": "First impressions last.",
+      "meaning": "Initial opinions stick."
+    },
+    {
+      "text": "Give a beggar a dime and he'll ask for a dollar.",
+      "meaning": "Greed increases."
+    },
+    {
+      "text": "God helps those who help themselves.",
+      "meaning": "Self-reliance."
+    },
+    {
+      "text": "Good fences make good neighbors.",
+      "meaning": "Boundaries prevent conflict."
+    },
+    {
+      "text": "Grin and bear it.",
+      "meaning": "Endure hardship."
+    },
+    {
+      "text": "He who pays the piper calls the tune.",
+      "meaning": "Payer controls."
+    },
+    {
+      "text": "Hope for the best, prepare for the worst.",
+      "meaning": "Optimism with caution."
+    },
+    {
+      "text": "If you lie down with dogs, you get up with fleas.",
+      "meaning": "Bad associations harm."
+    },
+    {
+      "text": "It never rains but it pours.",
+      "meaning": "Bad things come together."
+    },
+    {
+      "text": "It's a small world.",
+      "meaning": "World is connected."
+    },
+    {
+      "text": "It's better to give than to receive.",
+      "meaning": "Giving is rewarding."
+    },
+    {
+      "text": "It's the last straw that breaks the camel's back.",
+      "meaning": "Final problem causes collapse."
+    },
+    {
+      "text": "Judge not, lest ye be judged.",
+      "meaning": "Don't judge others."
+    },
+    {
+      "text": "Keep your powder dry.",
+      "meaning": "Be prepared."
+    },
+    {
+      "text": "Know which side your bread is buttered on.",
+      "meaning": "Know your interests."
+    },
+    {
+      "text": "Laugh and the world laughs with you, weep and you weep alone.",
+      "meaning": "Happiness attracts, sadness isolates."
+    },
+    {
+      "text": "Let bygones be bygones.",
+      "meaning": "Forget past."
+    },
+    {
+      "text": "Life is what you make it.",
+      "meaning": "You control your life."
+    },
+    {
+      "text": "Like water off a duck's back.",
+      "meaning": "Unaffected."
+    },
+    {
+      "text": "Little by little, one travels far.",
+      "meaning": "Small steps add up."
+    },
+    {
+      "text": "Loose lips sink ships.",
+      "meaning": "Secrets cause harm."
+    },
+    {
+      "text": "Love is blind.",
+      "meaning": "Love ignores faults."
+    },
+    {
+      "text": "Make love not war.",
+      "meaning": "Peace over conflict."
+    },
+    {
+      "text": "Man does not live by bread alone.",
+      "meaning": "Need more than food."
+    },
+    {
+      "text": "Measure twice, cut once.",
+      "meaning": "Plan carefully."
+    },
+    {
+      "text": "Might is right.",
+      "meaning": "Power rules."
+    },
+    {
+      "text": "Never look a gift horse in the mouth.",
+      "meaning": "Don't criticize gifts."
+    },
+    {
+      "text": "No pain, no gain.",
+      "meaning": "Effort needed for success."
+    },
+    {
+      "text": "Nothing is certain but death and taxes.",
+      "meaning": "Only certainties."
+    },
+    {
+      "text": "Old habits die hard.",
+      "meaning": "Hard to change habits."
+    },
+    {
+      "text": "Once bitten, twice shy.",
+      "meaning": "Cautious after bad experience."
+    },
+    {
+      "text": "One good turn deserves another.",
+      "meaning": "Return favors."
+    },
+    {
+      "text": "One man's meat is another man's poison.",
+      "meaning": "Preferences differ."
+    },
+    {
+      "text": "Out of the frying pan into the fire.",
+      "meaning": "Worse situation."
+    },
+    {
+      "text": "Penny wise, pound foolish.",
+      "meaning": "Cheap on small, wasteful on big."
+    },
+    {
+      "text": "Physician, heal thyself.",
+      "meaning": "Fix your own problems."
+    },
+    {
+      "text": "Possession is nine-tenths of the law.",
+      "meaning": "Ownership matters."
+    },
+    {
+      "text": "Power corrupts, absolute power corrupts absolutely.",
+      "meaning": "Power leads to corruption."
+    },
+    {
+      "text": "Put the cart before the horse.",
+      "meaning": "Wrong order."
+    },
+    {
+      "text": "Put the shoe on the other foot.",
+      "meaning": "See from other's perspective."
+    },
+    {
+      "text": "Red sky at night, shepherd's delight.",
+      "meaning": "Weather prediction."
+    },
+    {
+      "text": "Rules are made to be broken.",
+      "meaning": "Rules can be ignored."
+    },
+    {
+      "text": "Seek and ye shall find.",
+      "meaning": "Search and discover."
+    },
+    {
+      "text": "Set a thief to catch a thief.",
+      "meaning": "Use like to catch like."
+    },
+    {
+      "text": "Share and share alike.",
+      "meaning": "Equal sharing."
+    },
+    {
+      "text": "Spare the rod and spoil the child.",
+      "meaning": "Discipline needed."
+    },
+    {
+      "text": "Speak softly and carry a big stick.",
+      "meaning": "Gentle but strong."
+    },
+    {
+      "text": "Still waters run deep.",
+      "meaning": "Quiet people are deep."
+    },
+    {
+      "text": "Sticks and stones may break my bones, but words will never hurt me.",
+      "meaning": "Words less harmful."
+    },
+    {
+      "text": "Take the bull by the horns.",
+      "meaning": "Face problems directly."
+    },
+    {
+      "text": "That which does not kill us makes us stronger.",
+      "meaning": "Challenges strengthen."
+    },
+    {
+      "text": "The apple doesn't fall far from the tree.",
+      "meaning": "Children like parents."
+    },
+    {
+      "text": "The best laid plans of mice and men often go awry.",
+      "meaning": "Plans fail."
+    },
+    {
+      "text": "The best things in life are free.",
+      "meaning": "Good things don't cost."
+    },
+    {
+      "text": "The customer is always right.",
+      "meaning": "Accommodate customers."
+    },
+    {
+      "text": "The end justifies the means.",
+      "meaning": "Goal excuses methods."
+    },
+    {
+      "text": "The exception proves the rule.",
+      "meaning": "Exceptions confirm rules."
+    },
+    {
+      "text": "The more things change, the more they stay the same.",
+      "meaning": "Change is superficial."
+    },
+    {
+      "text": "The pot calling the kettle black.",
+      "meaning": "Hypocrisy."
+    },
+    {
+      "text": "The truth will out.",
+      "meaning": "Truth emerges."
+    },
+    {
+      "text": "There but for the grace of God go I.",
+      "meaning": "Could be me."
+    },
+    {
+      "text": "There's a time and place for everything.",
+      "meaning": "Timing matters."
+    },
+    {
+      "text": "They that sow the wind shall reap the whirlwind.",
+      "meaning": "Actions have big consequences."
+    },
+    {
+      "text": "Think before you speak.",
+      "meaning": "Consider words."
+    },
+    {
+      "text": "Those who can, do; those who can't, teach.",
+      "meaning": "Criticism of teachers."
+    },
+    {
+      "text": "Time flies when you're having fun.",
+      "meaning": "Fun makes time pass fast."
+    },
+    {
+      "text": "To make a long story short.",
+      "meaning": "Summarize."
+    },
+    {
+      "text": "Tomorrow is another day.",
+      "meaning": "New opportunities."
+    },
+    {
+      "text": "Too close for comfort.",
+      "meaning": "Uncomfortably near."
+    },
+    {
+      "text": "Truth is stranger than fiction.",
+      "meaning": "Reality odd."
+    },
+    {
+      "text": "Two heads are better than one.",
+      "meaning": "Collaboration better."
+    },
+    {
+      "text": "Use it or lose it.",
+      "meaning": "Practice to keep skills."
+    },
+    {
+      "text": "Virtue is its own reward.",
+      "meaning": "Good deeds reward themselves."
+    },
+    {
+      "text": "Walls have ears.",
+      "meaning": "Be careful of eavesdroppers."
+    },
+    {
+      "text": "We must all hang together or assuredly we shall all hang separately.",
+      "meaning": "Unity needed."
+    },
+    {
+      "text": "What you see is what you get.",
+      "meaning": "No hidden aspects."
+    },
+    {
+      "text": "When in doubt, do nothing.",
+      "meaning": "Caution in uncertainty."
+    },
+    {
+      "text": "When the cat's away, the mice will play.",
+      "meaning": "Misbehavior when unsupervised."
+    },
+    {
+      "text": "Where there's life, there's hope.",
+      "meaning": "Hope while alive."
+    },
+    {
+      "text": "While the iron is hot.",
+      "meaning": "Act now."
+    },
+    {
+      "text": "Who watches the watchmen?",
+      "meaning": "Who monitors monitors."
+    },
+    {
+      "text": "Wonders will never cease.",
+      "meaning": "Surprising."
+    },
+    {
+      "text": "You are what you eat.",
+      "meaning": "Diet affects you."
+    },
+    {
+      "text": "You can lead a horse to water, but you can't make it drink.",
+      "meaning": "Can't force action."
+    },
+    {
+      "text": "You can't make a silk purse out of a sow's ear.",
+      "meaning": "Can't make good from bad."
+    },
+    {
+      "text": "You can't please all the people all the time.",
+      "meaning": "Impossible to satisfy everyone."
+    },
+    {
+      "text": "You get what you pay for.",
+      "meaning": "Quality costs."
+    },
+    {
+      "text": "You scratch my back, I'll scratch yours.",
+      "meaning": "Mutual favors."
+    },
+    {
+      "text": "Your guess is as good as mine.",
+      "meaning": "I don't know either."
+    },
+    {
+      "text": "let the cat out of the bag",
+      "meaning": "to accidentally or prematurely reveal a secret or surprise "
+    },
+    {
+      "text": "An idle brain is the devil's workshop",
+      "meaning": "when people have no productive work or are lazy, they are more likely to engage in mischievous, negative, or harmful thoughts and actions"
+    }
+  ]
+}
