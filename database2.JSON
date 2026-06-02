@@ -1,0 +1,1096 @@
+{
+  "sayings": [
+    {
+      "text": "A bird in the hand is worth two in the bush.",
+      "meaning": "It's better to have something certain than risk losing it for something uncertain."
+    },
+    {
+      "text": "Actions speak louder than words.",
+      "meaning": "What you do is more important than what you say."
+    },
+    {
+      "text": "All good things come to those who wait.",
+      "meaning": "Patience will be rewarded."
+    },
+    {
+      "text": "An apple a day keeps the doctor away.",
+      "meaning": "Eating healthy can prevent illness."
+    },
+    {
+      "text": "Better late than never.",
+      "meaning": "It's better to do something late than not at all."
+    },
+    {
+      "text": "Knowledge is power.",
+      "meaning": "Having knowledge gives you control."
+    },
+    {
+      "text": "Practice makes perfect.",
+      "meaning": "Repetition improves skills."
+    },
+    {
+      "text": "Rome wasn't built in a day.",
+      "meaning": "Great things take time."
+    },
+    {
+      "text": "Time is money.",
+      "meaning": "Don't waste time as it has value."
+    },
+    {
+      "text": "The early bird catches the worm.",
+      "meaning": "Those who act first get the best opportunity."
+    },
+    {
+      "text": "A chain is only as strong as its weakest link.",
+      "meaning": "The whole is limited by the weakest part."
+    },
+    {
+      "text": "A penny saved is a penny earned.",
+      "meaning": "Saving money is as valuable as earning it."
+    },
+    {
+      "text": "A tough row to hoe.",
+      "meaning": "A difficult task or situation."
+    },
+    {
+      "text": "Ace in the hole.",
+      "meaning": "A hidden advantage."
+    },
+    {
+      "text": "Add insult to injury.",
+      "meaning": "Make a bad situation worse."
+    },
+    {
+      "text": "Against the grain.",
+      "meaning": "Contrary to natural tendency."
+    },
+    {
+      "text": "Against the odds.",
+      "meaning": "Despite seeming impossible."
+    },
+    {
+      "text": "Aim for the stars.",
+      "meaning": "Have ambitious goals."
+    },
+    {
+      "text": "All in a day's work.",
+      "meaning": "Something ordinary or routine."
+    },
+    {
+      "text": "All talks, no action.",
+      "meaning": "Someone who makes promises but doesn't follow through."
+    },
+    {
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "meaning": "A pangram containing all 26 letters."
+    },
+    {
+      "text": "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo.",
+      "meaning": "Grammatically correct sentence using only the word buffalo."
+    },
+    {
+      "text": "She sells sea shells by the sea shore.",
+      "meaning": "A famous tongue twister."
+    },
+    {
+      "text": "How much wood would a woodchuck chuck if a woodchuck could chuck wood.",
+      "meaning": "A nonsensical tongue twister."
+    },
+    {
+      "text": "Peter Piper picked a peck of pickled peppers.",
+      "meaning": "A nursery rhyme tongue twister."
+    },
+    {
+      "text": "Red lorry, yellow lorry.",
+      "meaning": "A British English tongue twister."
+    },
+    {
+      "text": "Unique New York.",
+      "meaning": "A tongue twister phrase."
+    },
+    {
+      "text": "The sixth sick sheikh's sixth sheep's sick.",
+      "meaning": "An extremely difficult tongue twister."
+    },
+    {
+      "text": "Toy boat, toy boat, toy boat.",
+      "meaning": "A simple tongue twister."
+    },
+    {
+      "text": "Irish wristwatch.",
+      "meaning": "A phrase difficult for non-Irish speakers."
+    },
+    {
+      "text": "Worcestershire sauce.",
+      "meaning": "Often mispronounced sauce name."
+    },
+    {
+      "text": "Rural.",
+      "meaning": "A commonly mispronounced word."
+    },
+    {
+      "text": "Fuzzy Wuzzy was a bear.",
+      "meaning": "A nonsense nursery rhyme."
+    },
+    {
+      "text": "I scream, you scream, we all scream for ice cream.",
+      "meaning": "A playful phrase about ice cream."
+    },
+    {
+      "text": "Can you can a can as a canner can can a can.",
+      "meaning": "A tongue twister about canning."
+    },
+    {
+      "text": "Life is what you make it.",
+      "meaning": "You control your own destiny."
+    },
+    {
+      "text": "Love conquers all.",
+      "meaning": "Love is the most powerful force."
+    },
+    {
+      "text": "Success is a journey, not a destination.",
+      "meaning": "Enjoy the process of achievement."
+    },
+    {
+      "text": "Failure is a stepping stone to success.",
+      "meaning": "Failures teach us and lead to success."
+    },
+    {
+      "text": "The only true failure is giving up.",
+      "meaning": "As long as you try, you haven't truly failed."
+    },
+    {
+      "text": "Life without love is like a tree without blossoms.",
+      "meaning": "Love is essential to meaningful life."
+    },
+    {
+      "text": "Success is not final, failure is not fatal.",
+      "meaning": "Both are temporary states."
+    },
+    {
+      "text": "The greatest wealth is health.",
+      "meaning": "Good health is more valuable than money."
+    },
+    {
+      "text": "Love is finding someone you cannot live without.",
+      "meaning": "True love is irreplaceable."
+    },
+    {
+      "text": "Success is walking from failure with no loss of enthusiasm.",
+      "meaning": "Perseverance leads to success."
+    },
+    {
+      "text": "To be or not to be.",
+      "meaning": "The fundamental question of existence."
+    },
+    {
+      "text": "All the world's a stage.",
+      "meaning": "Life is like a theatrical performance."
+    },
+    {
+      "text": "The course of true love never did run smooth.",
+      "meaning": "Love is complicated."
+    },
+    {
+      "text": "Some are born great, some achieve greatness.",
+      "meaning": "Different paths to becoming great."
+    },
+    {
+      "text": "Absence makes the heart grow fonder.",
+      "meaning": "Being away from someone or something can increase your affection for it."
+    },
+    {
+      "text": "A blessing in disguise.",
+      "meaning": "Something that seems bad at first but turns out to be helpful."
+    },
+    {
+      "text": "A watched pot never boils.",
+      "meaning": "Time feels slower when you are anxiously waiting."
+    },
+    {
+      "text": "Beauty is in the eye of the beholder.",
+      "meaning": "Different people find different things beautiful."
+    },
+    {
+      "text": "Beggars can't be choosers.",
+      "meaning": "When you depend on help, you may need to accept what is offered."
+    },
+    {
+      "text": "Birds of a feather flock together.",
+      "meaning": "People with similar interests or qualities often spend time together."
+    },
+    {
+      "text": "Blood is thicker than water.",
+      "meaning": "Family bonds are often considered especially strong."
+    },
+    {
+      "text": "Break the ice.",
+      "meaning": "Start a conversation or make people feel more comfortable."
+    },
+    {
+      "text": "Burn the midnight oil.",
+      "meaning": "Work late into the night."
+    },
+    {
+      "text": "By the skin of your teeth.",
+      "meaning": "Only just barely succeeding or escaping."
+    },
+    {
+      "text": "Curiosity killed the cat.",
+      "meaning": "Being too nosy or reckless can lead to trouble."
+    },
+    {
+      "text": "Don't bite the hand that feeds you.",
+      "meaning": "Do not harm or insult someone who helps you."
+    },
+    {
+      "text": "Don't count your chickens before they hatch.",
+      "meaning": "Do not assume success before it actually happens."
+    },
+    {
+      "text": "Don't cry over spilled milk.",
+      "meaning": "Do not waste energy worrying about something that cannot be changed."
+    },
+    {
+      "text": "Don't judge a book by its cover.",
+      "meaning": "Do not judge someone or something by appearance alone."
+    },
+    {
+      "text": "Don't put all your eggs in one basket.",
+      "meaning": "Do not risk everything on a single plan."
+    },
+    {
+      "text": "Easy come, easy go.",
+      "meaning": "Something gained quickly can be lost just as quickly."
+    },
+    {
+      "text": "Every cloud has a silver lining.",
+      "meaning": "There can be something hopeful in a bad situation."
+    },
+    {
+      "text": "Fortune favors the bold.",
+      "meaning": "People who take brave action are more likely to succeed."
+    },
+    {
+      "text": "Give credit where credit is due.",
+      "meaning": "Recognize people for what they contributed."
+    },
+    {
+      "text": "Haste makes waste.",
+      "meaning": "Rushing can cause mistakes and extra work."
+    },
+    {
+      "text": "Honesty is the best policy.",
+      "meaning": "Telling the truth is usually the wisest choice."
+    },
+    {
+      "text": "If it ain't broke, don't fix it.",
+      "meaning": "Do not change something that already works well."
+    },
+    {
+      "text": "If the shoe fits, wear it.",
+      "meaning": "If a criticism or description applies to you, accept it."
+    },
+    {
+      "text": "It takes two to tango.",
+      "meaning": "Some situations require responsibility or participation from more than one person."
+    },
+    {
+      "text": "Keep your chin up.",
+      "meaning": "Stay hopeful and brave during a difficult time."
+    },
+    {
+      "text": "Kill two birds with one stone.",
+      "meaning": "Solve two problems with one action."
+    },
+    {
+      "text": "Let sleeping dogs lie.",
+      "meaning": "Avoid restarting an old problem that is currently quiet."
+    },
+    {
+      "text": "Look before you leap.",
+      "meaning": "Think carefully before taking action."
+    },
+    {
+      "text": "Make hay while the sun shines.",
+      "meaning": "Use a good opportunity while it lasts."
+    },
+    {
+      "text": "Necessity is the mother of invention.",
+      "meaning": "Need often inspires creative solutions."
+    },
+    {
+      "text": "No pain, no gain.",
+      "meaning": "Progress often requires effort or discomfort."
+    },
+    {
+      "text": "No news is good news.",
+      "meaning": "If you have not heard bad news, things may be fine."
+    },
+    {
+      "text": "Once bitten, twice shy.",
+      "meaning": "After a bad experience, people become more cautious."
+    },
+    {
+      "text": "Out of sight, out of mind.",
+      "meaning": "People may forget what they do not see often."
+    },
+    {
+      "text": "Practice what you preach.",
+      "meaning": "Do the same things you advise others to do."
+    },
+    {
+      "text": "The grass is always greener on the other side.",
+      "meaning": "Other people's situations can seem better than your own."
+    },
+    {
+      "text": "The pen is mightier than the sword.",
+      "meaning": "Words and ideas can be more powerful than force."
+    },
+    {
+      "text": "There's no place like home.",
+      "meaning": "Home feels uniquely comforting and familiar."
+    },
+    {
+      "text": "Too many cooks spoil the broth.",
+      "meaning": "Too many people controlling one task can make it worse."
+    },
+    {
+      "text": "When in Rome, do as the Romans do.",
+      "meaning": "Follow local customs when you are in a new place."
+    },
+    {
+      "text": "Where there is smoke, there is fire.",
+      "meaning": "Signs of trouble often point to a real problem."
+    },
+    {
+      "text": "You can't have your cake and eat it too.",
+      "meaning": "You cannot keep two benefits when choosing one removes the other."
+    },
+    {
+      "text": "You reap what you sow.",
+      "meaning": "Your actions eventually bring matching consequences."
+    },
+    {
+      "text": "The squeaky wheel gets the grease.",
+      "meaning": "The person or problem that complains the most often gets attention."
+    },
+    {
+      "text": "Slow and steady wins the race.",
+      "meaning": "Consistent effort can beat rushed effort."
+    },
+    {
+      "text": "Still waters run deep.",
+      "meaning": "Quiet people may have deep thoughts or strong feelings."
+    },
+    {
+      "text": "Strike while the iron is hot.",
+      "meaning": "Act while the opportunity is available."
+    },
+    {
+      "text": "The best of both worlds.",
+      "meaning": "A situation that combines two different advantages."
+    },
+    {
+      "text": "The calm before the storm.",
+      "meaning": "A quiet period before trouble or intense activity."
+    },
+    {
+      "text": "The last straw.",
+      "meaning": "The final problem that makes a situation unbearable."
+    },
+    {
+      "text": "The writing on the wall.",
+      "meaning": "A clear sign that something bad or important is coming."
+    },
+    {
+      "text": "Through thick and thin.",
+      "meaning": "Remaining loyal in both good and bad times."
+    },
+    {
+      "text": "Under the weather.",
+      "meaning": "Feeling sick or unwell."
+    },
+    {
+      "text": "Up in the air.",
+      "meaning": "Uncertain or not yet decided."
+    },
+    {
+      "text": "We'll cross that bridge when we come to it.",
+      "meaning": "Deal with a problem only when it actually happens."
+    },
+    {
+      "text": "A journey begins with a single step.",
+      "meaning": "Big goals start with one small action."
+    },
+    {
+      "text": "All that glitters is not gold.",
+      "meaning": "Something attractive may not be truly valuable."
+    },
+    {
+      "text": "All's well that ends well.",
+      "meaning": "A good ending can make earlier problems feel less important."
+    },
+    {
+      "text": "Bad news travels fast.",
+      "meaning": "People often spread negative information quickly."
+    },
+    {
+      "text": "Better safe than sorry.",
+      "meaning": "It is wiser to be careful than to regret a mistake later."
+    },
+    {
+      "text": "Cut your coat according to your cloth.",
+      "meaning": "Live or plan within your resources."
+    },
+    {
+      "text": "Every dog has its day.",
+      "meaning": "Everyone gets a chance for success eventually."
+    },
+    {
+      "text": "First things first.",
+      "meaning": "Handle the most important or earliest task before anything else."
+    },
+    {
+      "text": "Good things come in small packages.",
+      "meaning": "Small things can have great value."
+    },
+    {
+      "text": "Great minds think alike.",
+      "meaning": "People sometimes joke this when they have the same idea."
+    },
+    {
+      "text": "Half a loaf is better than no bread.",
+      "meaning": "Having part of what you want is better than having nothing."
+    },
+    {
+      "text": "Hope for the best, prepare for the worst.",
+      "meaning": "Stay optimistic while still planning for problems."
+    },
+    {
+      "text": "It's a small world.",
+      "meaning": "Unexpected connections can make the world feel smaller."
+    },
+    {
+      "text": "Laughter is the best medicine.",
+      "meaning": "Humor can help people feel better."
+    },
+    {
+      "text": "Money doesn't grow on trees.",
+      "meaning": "Money is limited and should not be wasted."
+    },
+    {
+      "text": "Never look a gift horse in the mouth.",
+      "meaning": "Do not criticize something you received for free."
+    },
+    {
+      "text": "Nothing ventured, nothing gained.",
+      "meaning": "You must take some risks to make progress."
+    },
+    {
+      "text": "Old habits die hard.",
+      "meaning": "It is difficult to change long-standing behavior."
+    },
+    {
+      "text": "One good turn deserves another.",
+      "meaning": "A helpful action should be returned with kindness."
+    },
+    {
+      "text": "Out of the frying pan and into the fire.",
+      "meaning": "Leaving one bad situation only to enter a worse one."
+    },
+    {
+      "text": "Speak of the devil.",
+      "meaning": "Said when someone appears just after being mentioned."
+    },
+    {
+      "text": "The bigger they are, the harder they fall.",
+      "meaning": "Powerful people or things may suffer dramatic failure."
+    },
+    {
+      "text": "The devil is in the details.",
+      "meaning": "Small details can cause big problems."
+    },
+    {
+      "text": "The proof is in the pudding.",
+      "meaning": "The real value of something is shown by results."
+    },
+    {
+      "text": "There's no such thing as a free lunch.",
+      "meaning": "Everything has some cost, even if it is hidden."
+    },
+    {
+      "text": "Two heads are better than one.",
+      "meaning": "Two people thinking together can solve problems better than one."
+    },
+    {
+      "text": "Variety is the spice of life.",
+      "meaning": "Different experiences make life more interesting."
+    },
+    {
+      "text": "Waste not, want not.",
+      "meaning": "Avoiding waste helps prevent future need."
+    },
+    {
+      "text": "You can't teach an old dog new tricks.",
+      "meaning": "It can be hard to change someone's habits."
+    },
+    {
+      "text": "You win some, you lose some.",
+      "meaning": "Life includes both success and failure."
+    },
+    {
+      "text": "Brevity is the soul of wit.",
+      "meaning": "Clever speech is often short and clear."
+    },
+    {
+      "text": "Et tu, Brute?",
+      "meaning": "A famous expression of shock at betrayal."
+    },
+    {
+      "text": "Fair is foul, and foul is fair.",
+      "meaning": "A Shakespeare line about appearances being deceptive."
+    },
+    {
+      "text": "Friends, Romans, countrymen, lend me your ears.",
+      "meaning": "A famous opening asking a crowd to listen."
+    },
+    {
+      "text": "Good night, good night! Parting is such sweet sorrow.",
+      "meaning": "Saying goodbye can be painful even when love is present."
+    },
+    {
+      "text": "If music be the food of love, play on.",
+      "meaning": "A poetic line connecting music and romance."
+    },
+    {
+      "text": "The lady doth protest too much, methinks.",
+      "meaning": "Someone who denies something too strongly may seem suspicious."
+    },
+    {
+      "text": "What's in a name?",
+      "meaning": "A name may matter less than the thing itself."
+    },
+    {
+      "text": "Shall I compare thee to a summer's day?",
+      "meaning": "A famous romantic opening from a sonnet."
+    },
+    {
+      "text": "Uneasy lies the head that wears a crown.",
+      "meaning": "Leadership and power bring worry and responsibility."
+    },
+    {
+      "text": "This above all: to thine own self be true.",
+      "meaning": "Stay honest with yourself."
+    },
+    {
+      "text": "Cowards die many times before their deaths.",
+      "meaning": "Fear can make people suffer repeatedly before anything happens."
+    },
+    {
+      "text": "Now is the winter of our discontent.",
+      "meaning": "A dramatic line about hardship and dissatisfaction."
+    },
+    {
+      "text": "We are such stuff as dreams are made on.",
+      "meaning": "Human life can feel brief and dreamlike."
+    },
+    {
+      "text": "Hope is the thing with feathers.",
+      "meaning": "A poetic image of hope as something light and persistent."
+    },
+    {
+      "text": "Because I could not stop for Death.",
+      "meaning": "A famous poem opening about mortality."
+    },
+    {
+      "text": "I wandered lonely as a cloud.",
+      "meaning": "A famous poem opening about solitude and nature."
+    },
+    {
+      "text": "Tyger Tyger, burning bright.",
+      "meaning": "A famous poetic image of beauty, fear, and mystery."
+    },
+    {
+      "text": "O Captain! my Captain!",
+      "meaning": "A mournful poetic address to a fallen leader."
+    },
+    {
+      "text": "I celebrate myself, and sing myself.",
+      "meaning": "A poetic statement of selfhood and individuality."
+    },
+    {
+      "text": "I am the master of my fate.",
+      "meaning": "A line about taking control of one's life."
+    },
+    {
+      "text": "I am the captain of my soul.",
+      "meaning": "A line about inner strength and self-command."
+    },
+    {
+      "text": "Water, water, everywhere, nor any drop to drink.",
+      "meaning": "Having plenty nearby but none that is useful."
+    },
+    {
+      "text": "Season of mists and mellow fruitfulness.",
+      "meaning": "A rich poetic description of autumn."
+    },
+    {
+      "text": "A slumber did my spirit seal.",
+      "meaning": "A poetic line about stillness, grief, and mystery."
+    },
+    {
+      "text": "The child is father of the man.",
+      "meaning": "Childhood shapes the adult a person becomes."
+    },
+    {
+      "text": "The woods are lovely, dark and deep.",
+      "meaning": "A poetic line about beauty, quiet, and temptation to pause."
+    },
+    {
+      "text": "Two roads diverged in a yellow wood.",
+      "meaning": "A famous opening about choices and paths in life."
+    },
+    {
+      "text": "Whose woods these are I think I know.",
+      "meaning": "A quiet opening line from a winter poem."
+    },
+    {
+      "text": "Some say the world will end in fire.",
+      "meaning": "A poetic line about destruction through intense desire or conflict."
+    },
+    {
+      "text": "The moving finger writes; and, having writ, moves on.",
+      "meaning": "Time and fate continue after actions are done."
+    },
+    {
+      "text": "The quality of mercy is not strained.",
+      "meaning": "True mercy is freely given, not forced."
+    },
+    {
+      "text": "Under the spreading chestnut-tree.",
+      "meaning": "A familiar poetic opening that sets a simple village scene."
+    },
+    {
+      "text": "Listen my children and you shall hear.",
+      "meaning": "A storytelling opening that asks listeners to pay attention."
+    },
+    {
+      "text": "A little learning is a dangerous thing.",
+      "meaning": "Knowing only a little can lead to overconfidence."
+    },
+    {
+      "text": "To err is human; to forgive, divine.",
+      "meaning": "Mistakes are natural, but forgiveness is noble."
+    },
+    {
+      "text": "Fools rush in where angels fear to tread.",
+      "meaning": "Foolish people may act where wiser people are cautious."
+    },
+    {
+      "text": "For whom the bell tolls.",
+      "meaning": "A line reminding people that another person's loss matters to everyone."
+    },
+    {
+      "text": "No man is an island.",
+      "meaning": "No person is completely separate from others."
+    },
+    {
+      "text": "Gather ye rosebuds while ye may.",
+      "meaning": "Enjoy opportunities while they are available."
+    },
+    {
+      "text": "Had we but world enough and time.",
+      "meaning": "A poetic phrase imagining unlimited time and possibility."
+    },
+    {
+      "text": "The best laid schemes of mice and men.",
+      "meaning": "Even careful plans can fail."
+    },
+    {
+      "text": "My heart leaps up when I behold.",
+      "meaning": "A poetic line about sudden joy and wonder."
+    },
+    {
+      "text": "I must go down to the seas again.",
+      "meaning": "A poetic line about longing for the sea."
+    },
+    {
+      "text": "The fog comes on little cat feet.",
+      "meaning": "A poetic image of fog arriving softly and quietly."
+    },
+    {
+      "text": "Once upon a time.",
+      "meaning": "A traditional opening for fairy tales and stories."
+    },
+    {
+      "text": "And they lived happily ever after.",
+      "meaning": "A traditional ending for fairy tales."
+    },
+    {
+      "text": "It was the best of times, it was the worst of times.",
+      "meaning": "A famous story opening about an age of extremes."
+    },
+    {
+      "text": "Call me Ishmael.",
+      "meaning": "A famous short opening line from a novel."
+    },
+    {
+      "text": "It is a truth universally acknowledged.",
+      "meaning": "A famous opening that introduces a widely accepted social idea."
+    },
+    {
+      "text": "Happy families are all alike.",
+      "meaning": "A famous story opening comparing family happiness and unhappiness."
+    },
+    {
+      "text": "All children, except one, grow up.",
+      "meaning": "A famous opening about childhood and refusal to grow older."
+    },
+    {
+      "text": "Please, sir, I want some more.",
+      "meaning": "A famous plea from a hungry child in a story."
+    },
+    {
+      "text": "There was no possibility of taking a walk that day.",
+      "meaning": "A plain opening that sets a confined, gloomy mood."
+    },
+    {
+      "text": "It was a dark and stormy night.",
+      "meaning": "A classic dramatic story opening, often used as a cliche."
+    },
+    {
+      "text": "The Mole had been working very hard all the morning.",
+      "meaning": "A gentle story opening about leaving chores for adventure."
+    },
+    {
+      "text": "Curiouser and curiouser!",
+      "meaning": "A playful line used when things become stranger."
+    },
+    {
+      "text": "Begin at the beginning.",
+      "meaning": "Start a story or explanation from its first point."
+    },
+    {
+      "text": "We're all mad here.",
+      "meaning": "A playful line about being surrounded by strangeness."
+    },
+    {
+      "text": "Off with her head!",
+      "meaning": "A dramatic command from a story, often used jokingly."
+    },
+    {
+      "text": "Beware the Jabberwock, my son!",
+      "meaning": "A warning from a nonsense poem about a dangerous creature."
+    },
+    {
+      "text": "The time has come, the Walrus said.",
+      "meaning": "A story-poem line that signals a serious or strange conversation."
+    },
+    {
+      "text": "There is no place like home.",
+      "meaning": "Home is uniquely comforting and important."
+    },
+    {
+      "text": "Reader, I married him.",
+      "meaning": "A famous direct address that closes a romantic story arc."
+    },
+    {
+      "text": "The game is afoot.",
+      "meaning": "The chase, mystery, or investigation has begun."
+    },
+    {
+      "text": "Elementary, my dear Watson.",
+      "meaning": "A detective-style phrase meaning something is obvious."
+    },
+    {
+      "text": "The world is full of obvious things.",
+      "meaning": "Important clues can be overlooked because they seem ordinary."
+    },
+    {
+      "text": "The past, the present, and the future were all before him.",
+      "meaning": "A story line about seeing one's life across time."
+    },
+    {
+      "text": "God bless us, every one!",
+      "meaning": "A warm holiday line wishing blessing to all."
+    },
+    {
+      "text": "Bah! Humbug!",
+      "meaning": "A grumpy rejection of holiday cheer."
+    },
+    {
+      "text": "Marley was dead, to begin with.",
+      "meaning": "A famous opening that begins with a strange certainty."
+    },
+    {
+      "text": "The horror! The horror!",
+      "meaning": "A famous line expressing shock and moral dread."
+    },
+    {
+      "text": "Mirror, mirror on the wall.",
+      "meaning": "A fairy-tale line about asking for magical judgment."
+    },
+    {
+      "text": "Fee-fi-fo-fum.",
+      "meaning": "A traditional giant's chant from a fairy tale."
+    },
+    {
+      "text": "Open sesame.",
+      "meaning": "A magical phrase for opening a hidden door."
+    },
+    {
+      "text": "Rapunzel, Rapunzel, let down your hair.",
+      "meaning": "A fairy-tale line used to call someone from a tower."
+    },
+    {
+      "text": "Who's been sleeping in my bed?",
+      "meaning": "A fairy-tale question about someone entering a home."
+    },
+    {
+      "text": "I'll huff and I'll puff.",
+      "meaning": "A fairy-tale threat about trying to blow a house down."
+    },
+    {
+      "text": "Not by the hair of my chinny chin chin.",
+      "meaning": "A fairy-tale refusal to let danger inside."
+    },
+    {
+      "text": "The better to see you with.",
+      "meaning": "A fairy-tale answer that hides danger behind politeness."
+    },
+    {
+      "text": "The sky is falling!",
+      "meaning": "A traditional line about panic and exaggerated fear."
+    },
+    {
+      "text": "Run, run, as fast as you can.",
+      "meaning": "A nursery-story line about fleeing and being chased."
+    },
+    {
+      "text": "There was an old woman who lived in a shoe.",
+      "meaning": "A nursery rhyme opening."
+    },
+    {
+      "text": "Humpty Dumpty sat on a wall.",
+      "meaning": "A nursery rhyme opening about a famous fall."
+    },
+    {
+      "text": "Jack and Jill went up the hill.",
+      "meaning": "A nursery rhyme opening about a simple errand."
+    },
+    {
+      "text": "Twinkle, twinkle, little star.",
+      "meaning": "A nursery rhyme line about wonder at the night sky."
+    },
+    {
+      "text": "Mary had a little lamb.",
+      "meaning": "A nursery rhyme opening about a child and her pet."
+    },
+    {
+      "text": "Baa, baa, black sheep.",
+      "meaning": "A nursery rhyme opening about sharing wool."
+    },
+    {
+      "text": "Hickory dickory dock.",
+      "meaning": "A nursery rhyme opening built around rhythm and sound."
+    },
+    {
+      "text": "Press start to begin.",
+      "meaning": "A common game prompt telling the player to start."
+    },
+    {
+      "text": "Press any key to continue.",
+      "meaning": "A common game or computer prompt asking the player to proceed."
+    },
+    {
+      "text": "Game over.",
+      "meaning": "The game session has ended."
+    },
+    {
+      "text": "You win!",
+      "meaning": "The player has succeeded."
+    },
+    {
+      "text": "You lose.",
+      "meaning": "The player has failed the current challenge."
+    },
+    {
+      "text": "Level up!",
+      "meaning": "A character or player has gained a higher level."
+    },
+    {
+      "text": "New high score!",
+      "meaning": "The player has beaten the previous best score."
+    },
+    {
+      "text": "Checkpoint reached.",
+      "meaning": "Progress has been saved at a new point."
+    },
+    {
+      "text": "Mission complete.",
+      "meaning": "The main objective has been finished successfully."
+    },
+    {
+      "text": "Mission failed.",
+      "meaning": "The objective was not completed."
+    },
+    {
+      "text": "Quest accepted.",
+      "meaning": "The player has taken on a new task."
+    },
+    {
+      "text": "Quest complete.",
+      "meaning": "The player has finished a task."
+    },
+    {
+      "text": "Achievement unlocked.",
+      "meaning": "The player has earned a special milestone or reward."
+    },
+    {
+      "text": "Player one ready.",
+      "meaning": "The first player is prepared to start."
+    },
+    {
+      "text": "Round one, fight.",
+      "meaning": "A fighting-game style prompt to begin the first round."
+    },
+    {
+      "text": "Final round.",
+      "meaning": "The last round or stage is beginning."
+    },
+    {
+      "text": "Boss fight.",
+      "meaning": "A major enemy or final challenge is starting."
+    },
+    {
+      "text": "Critical hit!",
+      "meaning": "An attack has done extra or especially strong damage."
+    },
+    {
+      "text": "Power up!",
+      "meaning": "The player has gained a temporary or permanent boost."
+    },
+    {
+      "text": "Extra life.",
+      "meaning": "The player has gained another chance after failure."
+    },
+    {
+      "text": "Respawn in three, two, one.",
+      "meaning": "The player will return to play after a short countdown."
+    },
+    {
+      "text": "Save point reached.",
+      "meaning": "The game can save progress at this location."
+    },
+    {
+      "text": "Loading next level.",
+      "meaning": "The game is preparing the next area or stage."
+    },
+    {
+      "text": "Inventory full.",
+      "meaning": "The player cannot carry more items."
+    },
+    {
+      "text": "Not enough mana.",
+      "meaning": "The player lacks the magic energy needed for an action."
+    },
+    {
+      "text": "Not enough gold.",
+      "meaning": "The player lacks the money needed to buy something."
+    },
+    {
+      "text": "You found a secret.",
+      "meaning": "The player discovered something hidden."
+    },
+    {
+      "text": "Objective updated.",
+      "meaning": "The player's current goal has changed."
+    },
+    {
+      "text": "Enemy spotted.",
+      "meaning": "An opponent has been seen."
+    },
+    {
+      "text": "Low health.",
+      "meaning": "The player is close to being defeated."
+    },
+    {
+      "text": "No ammo.",
+      "meaning": "The player has no ammunition left."
+    },
+    {
+      "text": "Reloading.",
+      "meaning": "The player is preparing a weapon to fire again."
+    },
+    {
+      "text": "Stealth mode activated.",
+      "meaning": "The player has entered a hidden or quiet state."
+    },
+    {
+      "text": "Victory!",
+      "meaning": "The player or team has won."
+    },
+    {
+      "text": "Defeat.",
+      "meaning": "The player or team has lost."
+    },
+    {
+      "text": "Draw.",
+      "meaning": "No side has won."
+    },
+    {
+      "text": "Ready, set, go!",
+      "meaning": "A countdown phrase used to start a race or challenge."
+    },
+    {
+      "text": "Choose your character.",
+      "meaning": "The game asks the player to select who they will play as."
+    },
+    {
+      "text": "Select your difficulty.",
+      "meaning": "The game asks the player to choose how hard it should be."
+    },
+    {
+      "text": "The final boss awaits.",
+      "meaning": "The last major challenge is ahead."
+    },
+    {
+      "text": "Your party has leveled up.",
+      "meaning": "The player's group has become stronger."
+    },
+    {
+      "text": "Fast travel unlocked.",
+      "meaning": "The player can now move quickly to a location."
+    },
+    {
+      "text": "Crafting recipe learned.",
+      "meaning": "The player can now make a new item."
+    },
+    {
+      "text": "New area discovered.",
+      "meaning": "The player has entered or found a new location."
+    },
+    {
+      "text": "Connection lost.",
+      "meaning": "The game has lost network contact with the server or other players."
+    },
+    {
+      "text": "Match found.",
+      "meaning": "The game has found other players or a session to join."
+    },
+    {
+      "text": "Waiting for players.",
+      "meaning": "The game cannot start until more players are ready."
+    },
+    {
+      "text": "Return to checkpoint.",
+      "meaning": "Go back to the last saved progress point."
+    },
+    {
+      "text": "Tutorial complete.",
+      "meaning": "The beginner lesson or training section is finished."
+    }
+  ]
+}
